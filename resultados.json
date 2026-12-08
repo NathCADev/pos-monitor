@@ -1,5 +1,5 @@
 {
-  "ultima_atualizacao": "2026-12-04T08:28:38.840901",
+  "ultima_atualizacao": "2026-12-08T00:14:27.477876",
   "filtro_padrao_meses": 2,
   "filtro_extendido_meses": 6,
   "opcoes_periodo_meses": [
@@ -7,7 +7,7 @@
     4,
     6
   ],
-  "total_oportunidades": 3,
+  "total_oportunidades": 2,
   "total_extendido": 3,
   "oportunidades": [
     {
@@ -33,13 +33,12 @@
     }
   ],
   "institutos_unicos": [
-    "UFRGS",
-    "IFCE"
+    "IFCE",
+    "UFRGS"
   ],
   "estatisticas": {
     "por_instituto": {
-      "IFCE": 2,
-      "UFRGS": 1
+      "IFCE": 2
     }
   }
 }
